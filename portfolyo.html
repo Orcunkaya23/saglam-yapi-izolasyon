@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaptığımız İşler - Sağlam Yapı İzolasyon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Sağlam<span>Yapı</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="portfolyo.html" class="active">Yaptığımız İşler</a></li>
+                    <li><a href="musteri-iliskileri.html">Müşteri Yorumları</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1 class="banner-title gs_reveal gs_reveal_fromLeft">Yaptığımız İşler</h1>
+            <p class="banner-desc gs_reveal gs_reveal_fromRight">Öncesi ve sonrasıyla tamamladığımız profesyonel izolasyon projelerimiz.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section section-padding">
+        <div class="container">
+            
+            <!-- Filters -->
+            <div class="portfolio-filters gs_reveal">
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="cati">Çatı İzolasyonu</button>
+                <button class="filter-btn" data-filter="su">Su Yalıtımı</button>
+                <button class="filter-btn" data-filter="isi">Isı Yalıtımı</button>
+                <button class="filter-btn" data-filter="video">Videolar</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                
+                <!-- Item 1 (Çatı) -->
+                <div class="portfolio-item gs_reveal" data-category="cati">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img before-after">
+                            <!-- Placeholder görseller (Gri alan olarak kalacak) -->
+                            <div class="img-after">
+                                <span>Sonrası</span>
+                            </div>
+                            <div class="img-before">
+                                <span>Öncesi</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Fabrika Çatı İzolasyonu</h3>
+                            <p>Sandviç panel çatı tamiri ve su yalıtım kaplaması.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 (Su) -->
+                <div class="portfolio-item gs_reveal" data-category="su">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img before-after">
+                            <div class="img-after"><span>Sonrası</span></div>
+                            <div class="img-before"><span>Öncesi</span></div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Teras Su Yalıtımı</h3>
+                            <p>Açık teras polyurea su yalıtım uygulaması.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 (Isı) -->
+                <div class="portfolio-item gs_reveal" data-category="isi">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img before-after">
+                            <div class="img-after"><span>Sonrası</span></div>
+                            <div class="img-before"><span>Öncesi</span></div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Bina Dış Cephe Mantolama</h3>
+                            <p>15 katlı apartman EPS ısı yalıtımı ve dekoratif sıva.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 (Video) -->
+                <div class="portfolio-item gs_reveal" data-category="video">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img video-container">
+                            <div class="play-btn"><i class="fas fa-play"></i></div>
+                            <div class="img-after" style="background-color: #334155;"></div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Uygulama Anı - Polyurea</h3>
+                            <p>Temel perde beton su yalıtımı püskürtme işlemi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 (Çatı) -->
+                <div class="portfolio-item gs_reveal" data-category="cati">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img before-after">
+                            <div class="img-after"><span>Sonrası</span></div>
+                            <div class="img-before"><span>Öncesi</span></div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Şıngıl Çatı Yenileme</h3>
+                            <p>Eski kiremitlerin sökülüp membran ve şıngıl kaplanması.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 6 (Su) -->
+                <div class="portfolio-item gs_reveal" data-category="su">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img before-after">
+                            <div class="img-after"><span>Sonrası</span></div>
+                            <div class="img-before"><span>Öncesi</span></div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Asansör Kuyusu Yalıtımı</h3>
+                            <p>Negatif yönden kristalize su yalıtım uygulaması.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Ortak Alan -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="logo footer-logo">Sağlam<span>Yapı</span></a>
+                <p>Dam akıntısına son! Yenilikçi ve güvenilir izolasyon çözümleri.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Hızlı Linkler</h4>
+                <ul>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="portfolyo.html">Yaptığımız İşler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Bize Ulaşın</h4>
+                <p><i class="fas fa-phone"></i> +90 555 555 55 55</p>
+                <p><i class="fas fa-envelope"></i> info@saglamyapiizolasyon.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sağlam Yapı İzolasyon. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Butonu -->
+    <a href="https://wa.me/905555555555" class="whatsapp-float" target="_blank" title="WhatsApp Destek">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Ortak JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sağlam Yapı İzolasyon - Dam Akıntısına Son</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Sağlam<span>Yapı</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Anasayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="portfolyo.html">Yaptığımız İşler</a></li>
+                    <li><a href="musteri-iliskileri.html">Müşteri Yorumları</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section (3D CSS Animasyonlu) -->
+    <section class="hero" id="home">
+        <!-- 3D Arka Plan Elementi -->
+        <div class="hero-3d-bg">
+            <div class="cube">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face right"></div>
+                <div class="face left"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+        </div>
+
+        <div class="container hero-content">
+            <h1 class="hero-title">Sağlam Yapı İzolasyon</h1>
+            <p class="hero-slogan">"Dam akıntısına son!"</p>
+            <p class="hero-desc">Modern ve kalıcı yalıtım çözümleriyle yapılarınızı güvence altına alıyoruz.</p>
+            <a href="iletisim.html" class="btn btn-primary hero-btn">Hemen Bize Ulaşın</a>
+        </div>
+    </section>
+
+    <!-- Hizmetler Özeti (Scroll Animasyonlu) -->
+    <section class="services section-padding">
+        <div class="container">
+            <div class="section-title gs_reveal">
+                <h2>Hizmetlerimiz</h2>
+                <p>Profesyonel çözümlerle çatı ve yalıtım problemlerinize kalıcı son veriyoruz.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card gs_reveal gs_reveal_fromLeft">
+                    <div class="icon"><i class="fas fa-home"></i></div>
+                    <h3>Çatı İzolasyonu</h3>
+                    <p>Her türlü çatı akıntısı ve ısı kaybına karşı garantili ve etkili çözümler üretiyoruz.</p>
+                </div>
+                <div class="service-card gs_reveal">
+                    <div class="icon"><i class="fas fa-water"></i></div>
+                    <h3>Su Yalıtımı</h3>
+                    <p>Temel, teras ve ıslak hacimlerde yaşanabilecek problemlere kesin su yalıtım uygulamaları.</p>
+                </div>
+                <div class="service-card gs_reveal gs_reveal_fromRight">
+                    <div class="icon"><i class="fas fa-temperature-low"></i></div>
+                    <h3>Isı Yalıtımı</h3>
+                    <p>Enerji tasarrufu sağlayan, binanızın ömrünü uzatan uzun ömürlü mantolama sistemleri.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Ortak Alan -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="logo footer-logo">Sağlam<span>Yapı</span></a>
+                <p>Dam akıntısına son! Yenilikçi ve güvenilir izolasyon çözümleri.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Hızlı Linkler</h4>
+                <ul>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="portfolyo.html">Yaptığımız İşler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Bize Ulaşın</h4>
+                <p><i class="fas fa-phone"></i> +90 555 555 55 55</p>
+                <p><i class="fas fa-envelope"></i> info@saglamyapiizolasyon.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sağlam Yapı İzolasyon. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Butonu (Animasyonlu) -->
+    <a href="https://wa.me/905555555555" class="whatsapp-float" target="_blank" title="WhatsApp Destek">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Ortak JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
